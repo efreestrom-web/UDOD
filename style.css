@@ -174,8 +174,44 @@ nav {
 }
 
 .card h3 {
-    color: #4f7a52;
     margin-bottom: 15px;
+}
+
+/* DIVISION COLORS */
+
+.tau {
+    color: #fefeff;
+    border-top: 4px solid #fefeff;
+}
+
+.minotaur {
+    color: #9b0101;
+    border-top: 4px solid #9b0101;
+}
+
+.trident {
+    color: #fefeff;
+    border-top: 4px solid #3498db;
+}
+
+.bravo {
+    color: #fefeff;
+    border-top: 4px solid #928a00;
+}
+
+.apollo {
+    color: #fefeff;
+    border-top: 4px solid #206694;
+}
+
+.phantoms {
+    color: #fefeff;
+    border-top: 4px solid #161515;
+}
+
+.helios {
+    color: #fefeff;
+    border-top: 4px solid #ffd700;
 }
 
 /* GALLERY */
